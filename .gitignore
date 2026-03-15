@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm specific
+.idea/
+
+# Virtual Environments
+venv/
+env/
+miniconda3/
+mjx_env/
+
+# Reinforcement Learning specific (CRITICAL)
+runs/
+*.pth
+*.pt
+*_meta.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
